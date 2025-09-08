@@ -9,15 +9,25 @@ button {
 color: white;
 }
 
-body {
+/* body {
     font-family: Arial, sans-serif;
     background: #fdfdfd;
     color: #222;
     line-height: 1.6;
     min-height: 100vh;
     padding: 2rem;
+} */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('img1.jpg'); 
+    background-size: cover;      
+    background-position: center; 
+    background-repeat: no-repeat;
+    color: #222;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 2rem;
 }
-
 #salem {
    display: flex;              
     align-items: center;       
