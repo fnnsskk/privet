@@ -1,0 +1,51 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fdfdfd;
+    color: #222;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 2rem;
+}
+
+#salem {
+   display: flex;              
+    align-items: center;       
+    justify-content: center; 
+  
+    margin: 40px auto;
+    color: white;
+    width: fit-content;
+    min-width: 200px;
+    text-align: center;
+    border-radius: 5px;
+    height: 150px;
+    
+}
+
+.salem-bg {
+    background-color: rgb(0, 0, 0);
+    padding: 10px 20px;
+}
+
+#butt1 {
+    display: block;
+    margin: 40px auto; 
+    padding: 10px 20px;
+    background-color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 150px;
+    height: 80px;
+}
